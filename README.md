@@ -29,3 +29,5 @@ This repository provides the following:
 * Enhanced transfer functions
 
 * Please see [https://zenodo.org/records/16915369](https://zenodo.org/records/16915369) for the full data release.
+
+* Note added: the m_WDM = 5 keV, k_0 = 41.8 Mpc^-1 in the paper is mislabeled: it should be labeled m_WDM = 6 keV, k_0 = 52.0 Mpc^-1. In addition, the WDM transfer functions used to generated initial conditions inherited a h^-1 error (a = 0.0437 is in units of h^-1 Mpc, but k was input in units of Mpc^-1, creating a mismatch). Results are unaffected: the transfer functions shown in the paper correspond to the simulated initial conditions. However, users should be aware of these points when comparing to the results.
